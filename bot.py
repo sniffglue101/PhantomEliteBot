@@ -1,7 +1,8 @@
+import os
 import discord
 from discord import app_commands
 
-TOKEN = "MTUyNjE5MjM4ODgyODMwMzM2MQ.GD56Oc.WOTYy3A51u2hGWYOiIPLPPAzW9lAUJ3Eoo4r9g"
+TOKEN = os.getenv("MTUyNjE5MjM4ODgyODMwMzM2MQ.GD56Oc.WOTYy3A51u2hGWYOiIPLPPAzW9lAUJ3Eoo4r9g")
 
 intents = discord.Intents.default()
 intents.message_content = True
